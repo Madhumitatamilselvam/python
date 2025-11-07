@@ -1,0 +1,4 @@
+[
+  "tests/test_hello.py::test_greet_custom",
+  "tests/test_hello.py::test_greet_default"
+]
